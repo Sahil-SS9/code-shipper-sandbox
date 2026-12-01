@@ -1,0 +1,5 @@
+# Code-Shipper v2 live check: one approval from the maintainer is required.
+version: 1
+approvals:
+  - count: 1
+    approvers: [Sahil-SS9]
